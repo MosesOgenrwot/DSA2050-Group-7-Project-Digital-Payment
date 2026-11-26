@@ -1,0 +1,3 @@
+table_name,n_rows,n_distinct_keys
+raw_transaction,590540,590540
+raw_identity,144233,144233

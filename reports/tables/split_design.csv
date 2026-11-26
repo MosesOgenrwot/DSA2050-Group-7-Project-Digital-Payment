@@ -1,0 +1,6 @@
+period,days,rows,fraud_cases,fraud_rate,purpose
+train,1-105,368632,12484,0.03386575229497168,fit models and encodings
+gap,106-112,20891,866,0.0414532573835623,excluded (decorrelates periods)
+validation,113-141,85483,3371,0.03943474141057286,choose boosting rounds
+gap,142-148,18609,594,0.03192003869095599,excluded
+test,149-182,96925,3348,0.034542171782305904,final report only

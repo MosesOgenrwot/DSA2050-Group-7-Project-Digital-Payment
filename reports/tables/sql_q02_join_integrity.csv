@@ -1,0 +1,2 @@
+txn_rows,inner_join_rows,txn_without_identity,orphan_identity_rows
+590540,144233,446307,0

@@ -1,0 +1,9 @@
+check,value,status
+Transaction rows (CSV = DB),"590,540",PASS
+Identity rows (CSV = DB),"144,233",PASS
+Distinct TransactionID in both tables,unique in both,PASS
+INNER JOIN rows,"144,233",PASS
+Transactions without identity,"446,307",PASS
+Orphan identity rows (FK violations),0,PASS
+LEFT JOIN rows == transaction rows,"590,540",PASS
+Matched + unmatched == transaction rows,True,PASS

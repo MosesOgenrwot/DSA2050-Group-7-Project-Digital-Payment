@@ -1,0 +1,4 @@
+device_type,n_transactions,fraud_rate_pct
+desktop,85165,6.521
+mobile,55645,10.166
+unknown,3423,3.126
