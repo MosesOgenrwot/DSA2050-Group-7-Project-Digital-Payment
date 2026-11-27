@@ -1,0 +1,6 @@
+Topic,Observation,Uncertainty evidence,Causal-inference limit
+A1: risk rises with amount,Rejected as stated: U-shaped across deciles (Fig. 3),Decile intervals do not overlap between extremes and mid-range,"Association only; low-value pattern may reflect testing, not shown here"
+A2: missing identity is uninformative,Rejected: identity present => several-fold higher rate (Fig. 4),"Risk ratio 3.75, CI 3.65 to 3.85","Property of the capture pipeline, not a causal driver"
+A3: stable fraud rate over time,Rejected: lower in the first 30 days (Fig. 1),Block intervals do not overlap,Cause unknown; forces time-ordered validation
+"Product, card type, email, device patterns","Consistent differences across groups (Figs. 2, 6, 7, 8)","Narrow intervals at n >= 1,000",Proxies for customer and flow mix; not causes; fairness audit required
+Sampling for rare segments,Plain 1% SRS is unreliable for rare segments (Fig. 10),Relative RMSE by design,"Design choice for analysts, not a property of fraud"

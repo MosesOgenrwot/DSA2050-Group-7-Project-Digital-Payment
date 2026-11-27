@@ -1,0 +1,4 @@
+scenario,treatment_precision,control_precision,reviews_per_arm_simple,reviews_per_arm_with_design_effect,analyst_shifts_per_arm,operating_days_both_arms,recommended_duration_days
+100% of observed precision gain retained,0.6511508951406649,0.1979539641943734,18,26,2,1,28
+50% of observed precision gain retained,0.42455242966751916,0.1979539641943734,65,96,4,4,28
+25% of observed precision gain retained,0.3112531969309463,0.1979539641943734,231,342,14,12,28
