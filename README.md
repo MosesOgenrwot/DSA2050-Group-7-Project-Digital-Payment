@@ -1,6 +1,6 @@
 # Prioritising the Review Queue: Capacity-Constrained Triage of Card-Not-Present Payments
 
-DSA 2050 Data Science Methodology | Five-week group project | Option 10 (digital payments anomaly and service reliability)
+DSA 2050 Data Science Methodology | Five-week group project | Option 10 (Digital Payments Anomaly and Service Reliability)
 
 ## Decision problem
 A payments operations team can manually review only a small, fixed share of daily transactions. In what order should the day's transactions be reviewed, how many should be reviewed, and which customer groups bear the review burden? The project compares a transparent segment-rate baseline with a gradient-boosted candidate, judged by precision and fraud-value capture at a fixed daily quota on a later, unseen period.
