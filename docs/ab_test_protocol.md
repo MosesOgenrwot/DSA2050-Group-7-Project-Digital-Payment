@@ -1,10 +1,10 @@
-# Proposed Randomised Experiment (design only; no live experiment is run)
+# Proposed Randomised Experiment
 
 ## Question
 Does ordering the daily review queue by the candidate model score, instead of the baseline segment-rate score, increase confirmed fraud found per review, without raising friction for legitimate customers?
 
 ## Hypotheses
-* **H0:** the confirmed-fraud hit rate (precision) of reviewed items is equal in the treatment and control queues.
+* **H0:** the confirmed-fraud hit rate of reviewed items is equal in the treatment and control queues.
 * **H1:** the hit rate is higher in the treatment queue.
 
 ## Design
