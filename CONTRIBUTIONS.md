@@ -5,7 +5,7 @@ Group 7, DSA 2050 Data Science Methodology. Repository: https://github.com/Moses
 | Member | Student ID | Primary role | Main responsibilities | Second reader for |
 |---|---|---|---|---|
 | Moses Ogenrwot | 673380 | Project lead | Charter, research questions and assumptions, ethics and limitations, A/B-test design, recommendations and monitoring plan, putting the report together | Modelling and evaluation |
-| Susan Wanjiru | 673011 | Analyst | Descriptive statistics, the exploratory charts, bootstrap and day-clustered intervals, sampling comparison, interim findings memo | Data quality |
+| Susan Wanjiru | 673011 | Analyst | Descriptive statistics, exploratory charts, bootstrap and day-clustered intervals, sampling comparison, interim findings memo | Data quality |
 | Sylvia Kaguuku | 672060 | Data engineer | Source register, database and keys, SQL queries and join checks, quality audit, cleaning rules and decisions log, data dictionary | Exploratory analysis |
 | Rachel Momita | 665601 | Modelling and evaluation lead | Time-ordered split, baseline and candidate model, review-capacity metrics, subgroup audit, sensitivity runs, extensions, repository set-up and fresh-run check | Charter and ethics |
 
