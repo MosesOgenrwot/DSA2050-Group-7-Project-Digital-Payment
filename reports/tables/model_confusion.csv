@@ -1,0 +1,7 @@
+model,tp,fp,tn,fn
+Segment-rate baseline,1488,9873,83704,1860
+Logistic regression,1250,1386,92191,2098
+Random forest,1543,1431,92146,1805
+Neural network,1467,1425,92152,1881
+Gradient boosting,1634,1671,91906,1714
+Gradient boosting with history features,1633,1092,92485,1715

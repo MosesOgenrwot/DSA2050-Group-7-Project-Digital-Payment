@@ -1,0 +1,16 @@
+check,scope,result,severity,action
+Duplicate TransactionID,raw_transaction,0,None,None needed (key is unique)
+Duplicate rows ignoring TransactionID,raw_transaction,23 (0.004%),Low,Retain: repeated identical payments are plausible and cannot be confirmed as errors; flagged for monitoring
+Duplicate TransactionID,raw_identity,0,None,None needed
+Column types after load,raw_transaction (loaded subset),float64: 37; str: 14; int64: 4,Low,"M flags (T/F strings) converted to 1/0, except M4 (M0/M1/M2) kept categorical; other text kept as categories"
+Value set of M1-M9 match flags,raw_transaction,"non-T/F fields: {'M4': ['M0', 'M1', 'M2']}",Medium,M4 holds M0/M1/M2 labels: kept as a categorical field instead of a T/F flag (a blanket T/F mapping would have silently emptied it)
+Non-positive TransactionAmt,raw_transaction,0,None,None needed
+Missing label isFraud,raw_transaction,0,None,None needed
+TransactionID vs TransactionDT rank correlation,raw_transaction,1.0000,Medium,IDs are time-ordered: TransactionID is excluded from all models (it would encode time)
+Negative values in D (time-delta) fields,raw_transaction,"{'D4': 15, 'D6': 3, 'D11': 7, 'D12': 2, 'D14': 3, 'D15': 15}",Low,"Retain: field definitions are masked, negatives are rare; tree models are insensitive to this"
+TransactionAmt outliers (Tukey fences on log1p scale),raw_transaction,"15,954 high (> 603), 4,685 low",Low,Retain: genuine tail of the amount distribution; log1p transform used for modelling and plotting
+TransactionAmt extreme maximum,raw_transaction,"31,937.39",Low,Retain; no winsorising (trees are rank-based)
+dist1 upper tail,raw_transaction,"p99=2,040, max=10,286",Low,Retain
+Class balance (isFraud = 1),raw_transaction,"3.499% (20,663 cases)",Info,Severe imbalance: accuracy is not used; PR-AUC and capacity metrics are used instead
+Identity coverage after join,join,24.4% of transactions,Medium,"Missing identity is informative (fraud rate differs sharply); encoded as has_identity, never imputed"
+Orphan identity rows,join,0,None,None needed

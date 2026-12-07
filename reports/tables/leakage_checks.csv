@@ -1,0 +1,7 @@
+leakage control,satisfied
+Identifier and time-index fields excluded,True
+Periods are disjoint and separated by >= 7 days,True
+Categorical encodings fitted on training rows only,True
+Segment-rate baseline fitted on training rows only,True
+"Boosting rounds chosen on validation, test untouched until reporting",True
+Cleaning rules read no label (notebook 01),True

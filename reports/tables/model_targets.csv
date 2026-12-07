@@ -1,0 +1,31 @@
+model,metric,target,value,met
+Segment-rate baseline,ROC-AUC,0.85,0.7170174907166644,False
+Segment-rate baseline,PR-AUC,0.4,0.10716675424891615,False
+Segment-rate baseline,Accuracy,0.97,0.9654578282176941,False
+Segment-rate baseline,Precision at 2% capacity,0.6,0.1979539641943734,False
+Segment-rate baseline,Recall at 2% capacity,0.3,0.11559139784946236,False
+Logistic regression,ROC-AUC,0.85,0.8643757974332984,True
+Logistic regression,PR-AUC,0.4,0.36992086152402553,False
+Logistic regression,Accuracy,0.97,0.9685323703894764,False
+Logistic regression,Precision at 2% capacity,0.6,0.5340153452685422,False
+Logistic regression,Recall at 2% capacity,0.3,0.3118279569892473,True
+Random forest,ROC-AUC,0.85,0.8909728108831694,True
+Random forest,PR-AUC,0.4,0.47433726645607777,True
+Random forest,Accuracy,0.97,0.9710704152695383,True
+Random forest,Precision at 2% capacity,0.6,0.6138107416879796,True
+Random forest,Recall at 2% capacity,0.3,0.35842293906810035,True
+Neural network,ROC-AUC,0.85,0.8772837443372525,True
+Neural network,PR-AUC,0.4,0.45240703723666503,True
+Neural network,Accuracy,0.97,0.9712251741036885,True
+Neural network,Precision at 2% capacity,0.6,0.6081841432225064,True
+Neural network,Recall at 2% capacity,0.3,0.3551373954599761,True
+Gradient boosting,ROC-AUC,0.85,0.895107936590378,True
+Gradient boosting,PR-AUC,0.4,0.5011210291855676,True
+Gradient boosting,Accuracy,0.97,0.9727933969564095,True
+Gradient boosting,Precision at 2% capacity,0.6,0.6511508951406649,True
+Gradient boosting,Recall at 2% capacity,0.3,0.3802270011947431,True
+Gradient boosting with history features,ROC-AUC,0.85,0.9134876964643343,True
+Gradient boosting with history features,PR-AUC,0.4,0.5444964027867268,True
+Gradient boosting with history features,Accuracy,0.97,0.9740727366520505,True
+Gradient boosting with history features,Precision at 2% capacity,0.6,0.689002557544757,True
+Gradient boosting with history features,Recall at 2% capacity,0.3,0.40232974910394265,True

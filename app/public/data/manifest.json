@@ -1,0 +1,37 @@
+{
+ "version": "c2e684e471",
+ "generated_at": "2026-12-07T20:09:04+00:00",
+ "files": {
+  "results.json": {
+   "sha256": "038aa5155b1d9e5b21e55d0e1b48239eba35af6708054768f9429994d073f026",
+   "bytes": 162797
+  },
+  "model_outputs.json": {
+   "sha256": "36106241fa9baf28ac0397f9d1c09777699eccf32abce77dd50b750ae1a082cd",
+   "bytes": 28368
+  },
+  "app_model.json": {
+   "sha256": "db0f57aa942311b0f986120866eaeee2a5c76e09f119bfae8ffd48f2b2ec1350",
+   "bytes": 524719
+  },
+  "preview.json": {
+   "sha256": "0aba0d6d2f6878c72f30802e67e1e47765bbbd7e78cc1b43c1ee5a90a9a64a60",
+   "bytes": 8456
+  }
+ },
+ "models": {
+  "champion": "Gradient boosting with history features",
+  "reference": {
+   "name": "Reference model: gradient boosting on 99 fields",
+   "boosting_rounds": 300,
+   "test_transactions": 96925,
+   "test_days": 34
+  },
+  "app": {
+   "name": "Interpretable app model (gradient boosting on 16 enterable fields)",
+   "trained_at": "2026-12-07T20:09:03+00:00",
+   "rounds": 400,
+   "pr_auc": 0.15986180097141672
+  }
+ }
+}

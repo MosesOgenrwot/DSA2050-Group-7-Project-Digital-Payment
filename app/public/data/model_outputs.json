@@ -1,0 +1,1166 @@
+{
+ "test": {
+  "days": 34,
+  "transactions": 96925,
+  "fraud_cases": 3348,
+  "fraud_rate": 0.034542171782305904,
+  "fraud_value": 503071.19800000003
+ },
+ "grid": {
+  "Random review": [
+   {
+    "capacity": 0.005,
+    "alerts": 502,
+    "precision": 0.045816733067729085,
+    "recall": 0.006869772998805257,
+    "value_capture": 0.009906249890298827,
+    "fraud_value_caught": 4983.549
+   },
+   {
+    "capacity": 0.0075,
+    "alerts": 744,
+    "precision": 0.04704301075268817,
+    "recall": 0.01045400238948626,
+    "value_capture": 0.014553437026621428,
+    "fraud_value_caught": 7321.415
+   },
+   {
+    "capacity": 0.01,
+    "alerts": 985,
+    "precision": 0.04568527918781726,
+    "recall": 0.013440860215053764,
+    "value_capture": 0.016309152725535285,
+    "fraud_value_caught": 8204.665
+   },
+   {
+    "capacity": 0.015,
+    "alerts": 1471,
+    "precision": 0.03874915023793338,
+    "recall": 0.017025089605734768,
+    "value_capture": 0.01892494151493841,
+    "fraud_value_caught": 9520.593
+   },
+   {
+    "capacity": 0.02,
+    "alerts": 1955,
+    "precision": 0.037851662404092073,
+    "recall": 0.022102747909199524,
+    "value_capture": 0.02276599027241468,
+    "fraud_value_caught": 11452.914
+   },
+   {
+    "capacity": 0.03,
+    "alerts": 2924,
+    "precision": 0.035909712722298225,
+    "recall": 0.03136200716845878,
+    "value_capture": 0.03339136501310894,
+    "fraud_value_caught": 16798.234
+   },
+   {
+    "capacity": 0.04,
+    "alerts": 3895,
+    "precision": 0.03671373555840821,
+    "recall": 0.04271206690561529,
+    "value_capture": 0.046981393675413714,
+    "fraud_value_caught": 23634.986
+   },
+   {
+    "capacity": 0.05,
+    "alerts": 4860,
+    "precision": 0.037037037037037035,
+    "recall": 0.053763440860215055,
+    "value_capture": 0.05651093943167861,
+    "fraud_value_caught": 28429.026
+   },
+   {
+    "capacity": 0.075,
+    "alerts": 7286,
+    "precision": 0.03650837222069723,
+    "recall": 0.07945041816009558,
+    "value_capture": 0.08457073505527937,
+    "fraud_value_caught": 42545.100999999995
+   },
+   {
+    "capacity": 0.1,
+    "alerts": 9706,
+    "precision": 0.03575108180506903,
+    "recall": 0.10364396654719235,
+    "value_capture": 0.11046326885921225,
+    "fraud_value_caught": 55570.889
+   },
+   {
+    "capacity": 0.125,
+    "alerts": 12131,
+    "precision": 0.03462204270051933,
+    "recall": 0.12544802867383512,
+    "value_capture": 0.12842732054002423,
+    "fraud_value_caught": 64608.086
+   },
+   {
+    "capacity": 0.15,
+    "alerts": 14554,
+    "precision": 0.03517933214236636,
+    "recall": 0.15292712066905614,
+    "value_capture": 0.1500828457287272,
+    "fraud_value_caught": 75502.35699999999
+   },
+   {
+    "capacity": 0.2,
+    "alerts": 19397,
+    "precision": 0.036242717946074136,
+    "recall": 0.20997610513739545,
+    "value_capture": 0.22281699577641093,
+    "fraud_value_caught": 112092.813
+   },
+   {
+    "capacity": 0.25,
+    "alerts": 24243,
+    "precision": 0.035185414346409274,
+    "recall": 0.25477897252090803,
+    "value_capture": 0.2616558998474009,
+    "fraud_value_caught": 131631.547
+   },
+   {
+    "capacity": 0.3,
+    "alerts": 29093,
+    "precision": 0.034647509710239575,
+    "recall": 0.3010752688172043,
+    "value_capture": 0.30477292599843886,
+    "fraud_value_caught": 153322.481
+   }
+  ],
+  "Largest amount first": [
+   {
+    "capacity": 0.005,
+    "alerts": 502,
+    "precision": 0.03386454183266932,
+    "recall": 0.005077658303464755,
+    "value_capture": 0.06361095631636618,
+    "fraud_value_caught": 32000.84
+   },
+   {
+    "capacity": 0.0075,
+    "alerts": 744,
+    "precision": 0.041666666666666664,
+    "recall": 0.009259259259259259,
+    "value_capture": 0.09899290636789744,
+    "fraud_value_caught": 49800.479999999996
+   },
+   {
+    "capacity": 0.01,
+    "alerts": 985,
+    "precision": 0.0416243654822335,
+    "recall": 0.012246117084826763,
+    "value_capture": 0.12363520361982638,
+    "fraud_value_caught": 62197.31
+   },
+   {
+    "capacity": 0.015,
+    "alerts": 1471,
+    "precision": 0.046227056424201225,
+    "recall": 0.02031063321385902,
+    "value_capture": 0.18088680163319543,
+    "fraud_value_caught": 90998.93999999999
+   },
+   {
+    "capacity": 0.02,
+    "alerts": 1955,
+    "precision": 0.049104859335038366,
+    "recall": 0.02867383512544803,
+    "value_capture": 0.2313011368223867,
+    "fraud_value_caught": 116360.94
+   },
+   {
+    "capacity": 0.03,
+    "alerts": 2924,
+    "precision": 0.0560875512995896,
+    "recall": 0.04898446833930705,
+    "value_capture": 0.334168166788988,
+    "fraud_value_caught": 168110.38
+   },
+   {
+    "capacity": 0.04,
+    "alerts": 3895,
+    "precision": 0.054942233632862644,
+    "recall": 0.06391875746714457,
+    "value_capture": 0.38818924791635556,
+    "fraud_value_caught": 195286.83000000002
+   },
+   {
+    "capacity": 0.05,
+    "alerts": 4860,
+    "precision": 0.05596707818930041,
+    "recall": 0.08124253285543608,
+    "value_capture": 0.4426742593997599,
+    "fraud_value_caught": 222696.66999999998
+   },
+   {
+    "capacity": 0.075,
+    "alerts": 7286,
+    "precision": 0.050919571781498765,
+    "recall": 0.11081242532855436,
+    "value_capture": 0.5182773254293918,
+    "fraud_value_caught": 260730.395
+   },
+   {
+    "capacity": 0.1,
+    "alerts": 9706,
+    "precision": 0.04636307438697713,
+    "recall": 0.13440860215053763,
+    "value_capture": 0.564954825738205,
+    "fraud_value_caught": 284212.50100000005
+   },
+   {
+    "capacity": 0.125,
+    "alerts": 12131,
+    "precision": 0.04566812299068502,
+    "recall": 0.16547192353643966,
+    "value_capture": 0.6183974141966282,
+    "fraud_value_caught": 311097.92799999996
+   },
+   {
+    "capacity": 0.15,
+    "alerts": 14554,
+    "precision": 0.042531262883056205,
+    "recall": 0.18488649940262844,
+    "value_capture": 0.6460353371293579,
+    "fraud_value_caught": 325001.771
+   },
+   {
+    "capacity": 0.2,
+    "alerts": 19397,
+    "precision": 0.03995463215961231,
+    "recall": 0.23148148148148148,
+    "value_capture": 0.7011494345180143,
+    "fraud_value_caught": 352728.086
+   },
+   {
+    "capacity": 0.25,
+    "alerts": 24243,
+    "precision": 0.038196592830920265,
+    "recall": 0.2765830346475508,
+    "value_capture": 0.7456505649524383,
+    "fraud_value_caught": 375115.323
+   },
+   {
+    "capacity": 0.3,
+    "alerts": 29093,
+    "precision": 0.03646925377238511,
+    "recall": 0.31690561529271205,
+    "value_capture": 0.7778688475025756,
+    "fraud_value_caught": 391323.413
+   }
+  ],
+  "Segment-rate baseline": [
+   {
+    "capacity": 0.005,
+    "alerts": 502,
+    "precision": 0.20717131474103587,
+    "recall": 0.03106332138590203,
+    "value_capture": 0.011489264388377884,
+    "fraud_value_caught": 5779.918
+   },
+   {
+    "capacity": 0.0075,
+    "alerts": 744,
+    "precision": 0.20833333333333334,
+    "recall": 0.046296296296296294,
+    "value_capture": 0.01723771711534159,
+    "fraud_value_caught": 8671.798999999999
+   },
+   {
+    "capacity": 0.01,
+    "alerts": 985,
+    "precision": 0.2,
+    "recall": 0.05884109916367981,
+    "value_capture": 0.02116788645888648,
+    "fraud_value_caught": 10648.954
+   },
+   {
+    "capacity": 0.015,
+    "alerts": 1471,
+    "precision": 0.1964649898028552,
+    "recall": 0.08632019115890084,
+    "value_capture": 0.03149269141820359,
+    "fraud_value_caught": 15843.066
+   },
+   {
+    "capacity": 0.02,
+    "alerts": 1955,
+    "precision": 0.1979539641943734,
+    "recall": 0.11559139784946236,
+    "value_capture": 0.04227634594179251,
+    "fraud_value_caught": 21268.012
+   },
+   {
+    "capacity": 0.03,
+    "alerts": 2924,
+    "precision": 0.19254445964432285,
+    "recall": 0.1681600955794504,
+    "value_capture": 0.06426785140659155,
+    "fraud_value_caught": 32331.305
+   },
+   {
+    "capacity": 0.04,
+    "alerts": 3895,
+    "precision": 0.18279845956354301,
+    "recall": 0.2126642771804062,
+    "value_capture": 0.08543495865171752,
+    "fraud_value_caught": 42979.867
+   },
+   {
+    "capacity": 0.05,
+    "alerts": 4860,
+    "precision": 0.17037037037037037,
+    "recall": 0.24731182795698925,
+    "value_capture": 0.11102423120633514,
+    "fraud_value_caught": 55853.09300000001
+   },
+   {
+    "capacity": 0.075,
+    "alerts": 7286,
+    "precision": 0.14644523744166896,
+    "recall": 0.31869772998805257,
+    "value_capture": 0.14620404684746033,
+    "fraud_value_caught": 73551.045
+   },
+   {
+    "capacity": 0.1,
+    "alerts": 9706,
+    "precision": 0.13641046775190604,
+    "recall": 0.3954599761051374,
+    "value_capture": 0.1758543489504243,
+    "fraud_value_caught": 88467.258
+   },
+   {
+    "capacity": 0.125,
+    "alerts": 12131,
+    "precision": 0.12571098837688566,
+    "recall": 0.4554958183990442,
+    "value_capture": 0.208024111529438,
+    "fraud_value_caught": 104650.939
+   },
+   {
+    "capacity": 0.15,
+    "alerts": 14554,
+    "precision": 0.11247766936924557,
+    "recall": 0.48894862604540024,
+    "value_capture": 0.26202610589525344,
+    "fraud_value_caught": 131817.787
+   },
+   {
+    "capacity": 0.2,
+    "alerts": 19397,
+    "precision": 0.09243697478991597,
+    "recall": 0.5355436081242533,
+    "value_capture": 0.37673712737575565,
+    "fraud_value_caught": 189525.598
+   },
+   {
+    "capacity": 0.25,
+    "alerts": 24243,
+    "precision": 0.08179680732582602,
+    "recall": 0.5922939068100358,
+    "value_capture": 0.5109565545034442,
+    "fraud_value_caught": 257047.526
+   },
+   {
+    "capacity": 0.3,
+    "alerts": 29093,
+    "precision": 0.07472587907744131,
+    "recall": 0.6493428912783752,
+    "value_capture": 0.5924138932716239,
+    "fraud_value_caught": 298026.36699999997
+   }
+  ],
+  "Model, probability order": [
+   {
+    "capacity": 0.005,
+    "alerts": 502,
+    "precision": 0.8884462151394422,
+    "recall": 0.13321385902031063,
+    "value_capture": 0.08037682371949269,
+    "fraud_value_caught": 40435.26500000001
+   },
+   {
+    "capacity": 0.0075,
+    "alerts": 744,
+    "precision": 0.8440860215053764,
+    "recall": 0.1875746714456392,
+    "value_capture": 0.11613075690332007,
+    "fraud_value_caught": 58422.039000000004
+   },
+   {
+    "capacity": 0.01,
+    "alerts": 985,
+    "precision": 0.8020304568527918,
+    "recall": 0.23596176821983272,
+    "value_capture": 0.14586894517463508,
+    "fraud_value_caught": 73382.465
+   },
+   {
+    "capacity": 0.015,
+    "alerts": 1471,
+    "precision": 0.7212780421481985,
+    "recall": 0.31690561529271205,
+    "value_capture": 0.1935436065254525,
+    "fraud_value_caught": 97366.214
+   },
+   {
+    "capacity": 0.02,
+    "alerts": 1955,
+    "precision": 0.6511508951406649,
+    "recall": 0.3802270011947431,
+    "value_capture": 0.24975500386329014,
+    "fraud_value_caught": 125644.549
+   },
+   {
+    "capacity": 0.03,
+    "alerts": 2924,
+    "precision": 0.5273597811217511,
+    "recall": 0.460573476702509,
+    "value_capture": 0.3506128530140976,
+    "fraud_value_caught": 176383.228
+   },
+   {
+    "capacity": 0.04,
+    "alerts": 3895,
+    "precision": 0.44030808729139925,
+    "recall": 0.5122461170848268,
+    "value_capture": 0.43560922364710686,
+    "fraud_value_caught": 219142.454
+   },
+   {
+    "capacity": 0.05,
+    "alerts": 4860,
+    "precision": 0.37983539094650204,
+    "recall": 0.551373954599761,
+    "value_capture": 0.4905811781337559,
+    "fraud_value_caught": 246797.261
+   },
+   {
+    "capacity": 0.075,
+    "alerts": 7286,
+    "precision": 0.2880867416964041,
+    "recall": 0.6269414575866189,
+    "value_capture": 0.6076390105720184,
+    "fraud_value_caught": 305685.685
+   },
+   {
+    "capacity": 0.1,
+    "alerts": 9706,
+    "precision": 0.23634865031939006,
+    "recall": 0.6851851851851852,
+    "value_capture": 0.6756975540468131,
+    "fraud_value_caught": 339923.978
+   },
+   {
+    "capacity": 0.125,
+    "alerts": 12131,
+    "precision": 0.20023081361800346,
+    "recall": 0.7255077658303465,
+    "value_capture": 0.7257060659632516,
+    "fraud_value_caught": 365081.82
+   },
+   {
+    "capacity": 0.15,
+    "alerts": 14554,
+    "precision": 0.17424762951765838,
+    "recall": 0.7574671445639187,
+    "value_capture": 0.7568645760554951,
+    "fraud_value_caught": 380756.76900000003
+   },
+   {
+    "capacity": 0.2,
+    "alerts": 19397,
+    "precision": 0.13899056555137393,
+    "recall": 0.8052568697729988,
+    "value_capture": 0.8023046073887934,
+    "fraud_value_caught": 403616.33999999997
+   },
+   {
+    "capacity": 0.25,
+    "alerts": 24243,
+    "precision": 0.11661098048921338,
+    "recall": 0.8443847072879331,
+    "value_capture": 0.8442037582123714,
+    "fraud_value_caught": 424694.596
+   },
+   {
+    "capacity": 0.3,
+    "alerts": 29093,
+    "precision": 0.10053964871274877,
+    "recall": 0.8736559139784946,
+    "value_capture": 0.8854636834128595,
+    "fraud_value_caught": 445451.276
+   }
+  ],
+  "Model, expected-loss order": [
+   {
+    "capacity": 0.005,
+    "alerts": 502,
+    "precision": 0.49800796812749004,
+    "recall": 0.07467144563918758,
+    "value_capture": 0.23825837272441105,
+    "fraud_value_caught": 119860.925
+   },
+   {
+    "capacity": 0.0075,
+    "alerts": 744,
+    "precision": 0.4650537634408602,
+    "recall": 0.1033452807646356,
+    "value_capture": 0.2989317985165193,
+    "fraud_value_caught": 150383.978
+   },
+   {
+    "capacity": 0.01,
+    "alerts": 985,
+    "precision": 0.4446700507614213,
+    "recall": 0.13082437275985664,
+    "value_capture": 0.3489026815643697,
+    "fraud_value_caught": 175522.88999999998
+   },
+   {
+    "capacity": 0.015,
+    "alerts": 1471,
+    "precision": 0.4276002719238613,
+    "recall": 0.18787335722819593,
+    "value_capture": 0.4246688616826757,
+    "fraud_value_caught": 213638.67299999998
+   },
+   {
+    "capacity": 0.02,
+    "alerts": 1955,
+    "precision": 0.40664961636828645,
+    "recall": 0.23745519713261648,
+    "value_capture": 0.48529320098345197,
+    "fraud_value_caught": 244137.03199999998
+   },
+   {
+    "capacity": 0.03,
+    "alerts": 2924,
+    "precision": 0.356703146374829,
+    "recall": 0.31152927120669055,
+    "value_capture": 0.5577138725401648,
+    "fraud_value_caught": 280569.786
+   },
+   {
+    "capacity": 0.04,
+    "alerts": 3895,
+    "precision": 0.3214377406931964,
+    "recall": 0.3739545997610514,
+    "value_capture": 0.6351521340722829,
+    "fraud_value_caught": 319526.745
+   },
+   {
+    "capacity": 0.05,
+    "alerts": 4860,
+    "precision": 0.2897119341563786,
+    "recall": 0.42054958183990443,
+    "value_capture": 0.6749295653375886,
+    "fraud_value_caught": 339537.625
+   },
+   {
+    "capacity": 0.075,
+    "alerts": 7286,
+    "precision": 0.24114740598407905,
+    "recall": 0.5247909199522103,
+    "value_capture": 0.7484820309669168,
+    "fraud_value_caught": 376539.752
+   },
+   {
+    "capacity": 0.1,
+    "alerts": 9706,
+    "precision": 0.19925819080980836,
+    "recall": 0.5776583034647551,
+    "value_capture": 0.7960956134880931,
+    "fraud_value_caught": 400492.774
+   },
+   {
+    "capacity": 0.125,
+    "alerts": 12131,
+    "precision": 0.17327508037259912,
+    "recall": 0.6278375149342891,
+    "value_capture": 0.8350537412400222,
+    "fraud_value_caught": 420091.486
+   },
+   {
+    "capacity": 0.15,
+    "alerts": 14554,
+    "precision": 0.1526040950941322,
+    "recall": 0.6633811230585425,
+    "value_capture": 0.8565762832639844,
+    "fraud_value_caught": 430918.857
+   },
+   {
+    "capacity": 0.2,
+    "alerts": 19397,
+    "precision": 0.12496777852245193,
+    "recall": 0.7240143369175627,
+    "value_capture": 0.8892370359871008,
+    "fraud_value_caught": 447349.54099999997
+   },
+   {
+    "capacity": 0.25,
+    "alerts": 24243,
+    "precision": 0.10737119993400157,
+    "recall": 0.777479091995221,
+    "value_capture": 0.915206395894682,
+    "fraud_value_caught": 460413.978
+   },
+   {
+    "capacity": 0.3,
+    "alerts": 29093,
+    "precision": 0.09424947581892551,
+    "recall": 0.8189964157706093,
+    "value_capture": 0.9364982310118258,
+    "fraud_value_caught": 471125.287
+   }
+  ],
+  "Model, expected-loss order (calibrated)": [
+   {
+    "capacity": 0.005,
+    "alerts": 502,
+    "precision": 0.43824701195219123,
+    "recall": 0.06571087216248507,
+    "value_capture": 0.246843630670345,
+    "fraud_value_caught": 124179.92100000002
+   },
+   {
+    "capacity": 0.0075,
+    "alerts": 744,
+    "precision": 0.40725806451612906,
+    "recall": 0.09050179211469533,
+    "value_capture": 0.31505501533403224,
+    "fraud_value_caught": 158495.104
+   },
+   {
+    "capacity": 0.01,
+    "alerts": 985,
+    "precision": 0.38071065989847713,
+    "recall": 0.11200716845878136,
+    "value_capture": 0.3559098229272907,
+    "fraud_value_caught": 179047.981
+   },
+   {
+    "capacity": 0.015,
+    "alerts": 1471,
+    "precision": 0.35961930659415364,
+    "recall": 0.1580047789725209,
+    "value_capture": 0.4261737301844102,
+    "fraud_value_caught": 214395.729
+   },
+   {
+    "capacity": 0.02,
+    "alerts": 1955,
+    "precision": 0.34373401534526854,
+    "recall": 0.2007168458781362,
+    "value_capture": 0.4847752564041641,
+    "fraud_value_caught": 243876.469
+   },
+   {
+    "capacity": 0.03,
+    "alerts": 2924,
+    "precision": 0.3235294117647059,
+    "recall": 0.28255675029868577,
+    "value_capture": 0.5636770781697583,
+    "fraud_value_caught": 283569.703
+   },
+   {
+    "capacity": 0.04,
+    "alerts": 3895,
+    "precision": 0.2962772785622593,
+    "recall": 0.34468339307048984,
+    "value_capture": 0.6287453649850969,
+    "fraud_value_caught": 316303.684
+   },
+   {
+    "capacity": 0.05,
+    "alerts": 4860,
+    "precision": 0.2705761316872428,
+    "recall": 0.39277180406212664,
+    "value_capture": 0.6715036864424108,
+    "fraud_value_caught": 337814.164
+   },
+   {
+    "capacity": 0.075,
+    "alerts": 7286,
+    "precision": 0.231265440570958,
+    "recall": 0.5032855436081243,
+    "value_capture": 0.7498381968589662,
+    "fraud_value_caught": 377222.0
+   },
+   {
+    "capacity": 0.1,
+    "alerts": 9706,
+    "precision": 0.1989491036472285,
+    "recall": 0.5767622461170848,
+    "value_capture": 0.7937220965689235,
+    "fraud_value_caught": 399298.726
+   },
+   {
+    "capacity": 0.125,
+    "alerts": 12131,
+    "precision": 0.17376968098260653,
+    "recall": 0.6296296296296297,
+    "value_capture": 0.8334046903635298,
+    "fraud_value_caught": 419261.896
+   },
+   {
+    "capacity": 0.15,
+    "alerts": 14554,
+    "precision": 0.15356602995740004,
+    "recall": 0.6675627240143369,
+    "value_capture": 0.8527564243500976,
+    "fraud_value_caught": 428997.196
+   },
+   {
+    "capacity": 0.2,
+    "alerts": 19397,
+    "precision": 0.126823735629221,
+    "recall": 0.7347670250896058,
+    "value_capture": 0.8902112141987504,
+    "fraud_value_caught": 447839.622
+   },
+   {
+    "capacity": 0.25,
+    "alerts": 24243,
+    "precision": 0.10877366662541765,
+    "recall": 0.7876344086021505,
+    "value_capture": 0.9159139100624878,
+    "fraud_value_caught": 460769.908
+   },
+   {
+    "capacity": 0.3,
+    "alerts": 29093,
+    "precision": 0.09524627917368439,
+    "recall": 0.8276583034647551,
+    "value_capture": 0.9360334995763363,
+    "fraud_value_caught": 470891.494
+   }
+  ]
+ },
+ "segments": [
+  {
+   "ProductCD": "C",
+   "card6": "credit",
+   "has_identity": 0,
+   "device_type": "missing",
+   "fraud_cases": 189,
+   "n": 2236,
+   "smoothed_rate": 0.08341788609569055
+  },
+  {
+   "ProductCD": "C",
+   "card6": "credit",
+   "has_identity": 1,
+   "device_type": "desktop",
+   "fraud_cases": 1297,
+   "n": 8911,
+   "smoothed_rate": 0.14492727235964165
+  },
+  {
+   "ProductCD": "C",
+   "card6": "credit",
+   "has_identity": 1,
+   "device_type": "missing",
+   "fraud_cases": 15,
+   "n": 260,
+   "smoothed_rate": 0.053849314886285755
+  },
+  {
+   "ProductCD": "C",
+   "card6": "credit",
+   "has_identity": 1,
+   "device_type": "mobile",
+   "fraud_cases": 1323,
+   "n": 6064,
+   "smoothed_rate": 0.2166655687953465
+  },
+  {
+   "ProductCD": "C",
+   "card6": "debit",
+   "has_identity": 0,
+   "device_type": "missing",
+   "fraud_cases": 85,
+   "n": 2526,
+   "smoothed_rate": 0.03365422655852041
+  },
+  {
+   "ProductCD": "C",
+   "card6": "debit",
+   "has_identity": 1,
+   "device_type": "desktop",
+   "fraud_cases": 802,
+   "n": 11312,
+   "smoothed_rate": 0.07073519517820354
+  },
+  {
+   "ProductCD": "C",
+   "card6": "debit",
+   "has_identity": 1,
+   "device_type": "missing",
+   "fraud_cases": 14,
+   "n": 395,
+   "smoothed_rate": 0.03526581486460356
+  },
+  {
+   "ProductCD": "C",
+   "card6": "debit",
+   "has_identity": 1,
+   "device_type": "mobile",
+   "fraud_cases": 845,
+   "n": 10977,
+   "smoothed_rate": 0.07678364810145538
+  },
+  {
+   "ProductCD": "C",
+   "card6": "missing",
+   "has_identity": 0,
+   "device_type": "missing",
+   "fraud_cases": 6,
+   "n": 15,
+   "smoothed_rate": 0.11835827099613207
+  },
+  {
+   "ProductCD": "C",
+   "card6": "missing",
+   "has_identity": 1,
+   "device_type": "desktop",
+   "fraud_cases": 0,
+   "n": 29,
+   "smoothed_rate": 0.02143402043985549
+  },
+  {
+   "ProductCD": "C",
+   "card6": "missing",
+   "has_identity": 1,
+   "device_type": "mobile",
+   "fraud_cases": 0,
+   "n": 31,
+   "smoothed_rate": 0.020904785367266466
+  },
+  {
+   "ProductCD": "C",
+   "card6": "other",
+   "has_identity": 1,
+   "device_type": "desktop",
+   "fraud_cases": 0,
+   "n": 8,
+   "smoothed_rate": 0.029194614047389374
+  },
+  {
+   "ProductCD": "C",
+   "card6": "other",
+   "has_identity": 1,
+   "device_type": "mobile",
+   "fraud_cases": 0,
+   "n": 4,
+   "smoothed_rate": 0.0313571780508997
+  },
+  {
+   "ProductCD": "H",
+   "card6": "credit",
+   "has_identity": 0,
+   "device_type": "missing",
+   "fraud_cases": 1,
+   "n": 50,
+   "smoothed_rate": 0.026932876147485837
+  },
+  {
+   "ProductCD": "H",
+   "card6": "credit",
+   "has_identity": 1,
+   "device_type": "desktop",
+   "fraud_cases": 375,
+   "n": 9423,
+   "smoothed_rate": 0.03976494116064062
+  },
+  {
+   "ProductCD": "H",
+   "card6": "credit",
+   "has_identity": 1,
+   "device_type": "missing",
+   "fraud_cases": 1,
+   "n": 378,
+   "smoothed_rate": 0.006292728071842485
+  },
+  {
+   "ProductCD": "H",
+   "card6": "credit",
+   "has_identity": 1,
+   "device_type": "mobile",
+   "fraud_cases": 315,
+   "n": 4688,
+   "smoothed_rate": 0.06684113288618584
+  },
+  {
+   "ProductCD": "H",
+   "card6": "debit",
+   "has_identity": 0,
+   "device_type": "missing",
+   "fraud_cases": 2,
+   "n": 47,
+   "smoothed_rate": 0.03807513004895447
+  },
+  {
+   "ProductCD": "H",
+   "card6": "debit",
+   "has_identity": 1,
+   "device_type": "desktop",
+   "fraud_cases": 274,
+   "n": 6293,
+   "smoothed_rate": 0.043464179034328955
+  },
+  {
+   "ProductCD": "H",
+   "card6": "debit",
+   "has_identity": 1,
+   "device_type": "missing",
+   "fraud_cases": 1,
+   "n": 275,
+   "smoothed_rate": 0.008287038814611026
+  },
+  {
+   "ProductCD": "H",
+   "card6": "debit",
+   "has_identity": 1,
+   "device_type": "mobile",
+   "fraud_cases": 229,
+   "n": 5853,
+   "smoothed_rate": 0.03908068568774328
+  },
+  {
+   "ProductCD": "H",
+   "card6": "missing",
+   "has_identity": 1,
+   "device_type": "mobile",
+   "fraud_cases": 0,
+   "n": 1,
+   "smoothed_rate": 0.03320171793624674
+  },
+  {
+   "ProductCD": "R",
+   "card6": "credit",
+   "has_identity": 0,
+   "device_type": "missing",
+   "fraud_cases": 2,
+   "n": 84,
+   "smoothed_rate": 0.027561847871258087
+  },
+  {
+   "ProductCD": "R",
+   "card6": "credit",
+   "has_identity": 1,
+   "device_type": "desktop",
+   "fraud_cases": 255,
+   "n": 14151,
+   "smoothed_rate": 0.018075719147577534
+  },
+  {
+   "ProductCD": "R",
+   "card6": "credit",
+   "has_identity": 1,
+   "device_type": "missing",
+   "fraud_cases": 2,
+   "n": 606,
+   "smoothed_rate": 0.005630011607848451
+  },
+  {
+   "ProductCD": "R",
+   "card6": "credit",
+   "has_identity": 1,
+   "device_type": "mobile",
+   "fraud_cases": 433,
+   "n": 5220,
+   "smoothed_rate": 0.0824844948035576
+  },
+  {
+   "ProductCD": "R",
+   "card6": "debit",
+   "has_identity": 0,
+   "device_type": "missing",
+   "fraud_cases": 1,
+   "n": 37,
+   "smoothed_rate": 0.030957328905156137
+  },
+  {
+   "ProductCD": "R",
+   "card6": "debit",
+   "has_identity": 1,
+   "device_type": "desktop",
+   "fraud_cases": 98,
+   "n": 4997,
+   "smoothed_rate": 0.01975297951550398
+  },
+  {
+   "ProductCD": "R",
+   "card6": "debit",
+   "has_identity": 1,
+   "device_type": "missing",
+   "fraud_cases": 7,
+   "n": 230,
+   "smoothed_rate": 0.03104745576695923
+  },
+  {
+   "ProductCD": "R",
+   "card6": "debit",
+   "has_identity": 1,
+   "device_type": "mobile",
+   "fraud_cases": 140,
+   "n": 3282,
+   "smoothed_rate": 0.04252499628293775
+  },
+  {
+   "ProductCD": "R",
+   "card6": "missing",
+   "has_identity": 1,
+   "device_type": "desktop",
+   "fraud_cases": 0,
+   "n": 2,
+   "smoothed_rate": 0.03256322336054969
+  },
+  {
+   "ProductCD": "R",
+   "card6": "missing",
+   "has_identity": 1,
+   "device_type": "mobile",
+   "fraud_cases": 0,
+   "n": 1,
+   "smoothed_rate": 0.03320171793624674
+  },
+  {
+   "ProductCD": "R",
+   "card6": "other",
+   "has_identity": 1,
+   "device_type": "desktop",
+   "fraud_cases": 0,
+   "n": 1,
+   "smoothed_rate": 0.03320171793624674
+  },
+  {
+   "ProductCD": "S",
+   "card6": "credit",
+   "has_identity": 0,
+   "device_type": "missing",
+   "fraud_cases": 1,
+   "n": 12,
+   "smoothed_rate": 0.043440122818525544
+  },
+  {
+   "ProductCD": "S",
+   "card6": "credit",
+   "has_identity": 1,
+   "device_type": "desktop",
+   "fraud_cases": 92,
+   "n": 2832,
+   "smoothed_rate": 0.032509815272293054
+  },
+  {
+   "ProductCD": "S",
+   "card6": "credit",
+   "has_identity": 1,
+   "device_type": "missing",
+   "fraud_cases": 0,
+   "n": 105,
+   "smoothed_rate": 0.010924436224184412
+  },
+  {
+   "ProductCD": "S",
+   "card6": "credit",
+   "has_identity": 1,
+   "device_type": "mobile",
+   "fraud_cases": 109,
+   "n": 467,
+   "smoothed_rate": 0.21410693929351757
+  },
+  {
+   "ProductCD": "S",
+   "card6": "debit",
+   "has_identity": 0,
+   "device_type": "missing",
+   "fraud_cases": 0,
+   "n": 13,
+   "smoothed_rate": 0.026877581186485457
+  },
+  {
+   "ProductCD": "S",
+   "card6": "debit",
+   "has_identity": 1,
+   "device_type": "desktop",
+   "fraud_cases": 125,
+   "n": 2228,
+   "smoothed_rate": 0.05561601739014424
+  },
+  {
+   "ProductCD": "S",
+   "card6": "debit",
+   "has_identity": 1,
+   "device_type": "missing",
+   "fraud_cases": 0,
+   "n": 65,
+   "smoothed_rate": 0.014724240128248555
+  },
+  {
+   "ProductCD": "S",
+   "card6": "debit",
+   "has_identity": 1,
+   "device_type": "mobile",
+   "fraud_cases": 70,
+   "n": 803,
+   "smoothed_rate": 0.08404840283088931
+  },
+  {
+   "ProductCD": "S",
+   "card6": "missing",
+   "has_identity": 1,
+   "device_type": "desktop",
+   "fraud_cases": 0,
+   "n": 1,
+   "smoothed_rate": 0.03320171793624674
+  },
+  {
+   "ProductCD": "W",
+   "card6": "credit",
+   "has_identity": 0,
+   "device_type": "missing",
+   "fraud_cases": 1852,
+   "n": 43434,
+   "smoothed_rate": 0.04262931854509127
+  },
+  {
+   "ProductCD": "W",
+   "card6": "debit",
+   "has_identity": 0,
+   "device_type": "missing",
+   "fraud_cases": 3505,
+   "n": 219517,
+   "smoothed_rate": 0.015970948674503674
+  },
+  {
+   "ProductCD": "W",
+   "card6": "missing",
+   "has_identity": 0,
+   "device_type": "missing",
+   "fraud_cases": 18,
+   "n": 744,
+   "smoothed_rate": 0.02480262923771862
+  },
+  {
+   "ProductCD": "W",
+   "card6": "other",
+   "has_identity": 0,
+   "device_type": "missing",
+   "fraud_cases": 0,
+   "n": 24,
+   "smoothed_rate": 0.02288226506417005
+  }
+ ],
+ "segment_prior": 0.03386575229497168,
+ "segment_m": 50.0,
+ "amount_thresholds": {
+  "low": 25.95,
+  "high": 280.0
+ },
+ "boosting_rounds": 300
+}

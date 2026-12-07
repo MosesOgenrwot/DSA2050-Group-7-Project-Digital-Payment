@@ -1,0 +1,18 @@
+# Raw and derived data must never be committed (licence restricts redistribution)
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/preview/
+*.sqlite
+*.pkl
+*.csv.zip
+ieee-fraud-detection.zip
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.venv/
+.env
+.DS_Store

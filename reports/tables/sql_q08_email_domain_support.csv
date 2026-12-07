@@ -1,0 +1,10 @@
+purchaser_email_domain,n_transactions,fraud_rate_pct
+outlook.com,5096,9.458
+hotmail.com,45250,5.295
+gmail.com,228355,4.354
+icloud.com,6267,3.143
+comcast.net,7888,3.119
+missing,94456,2.954
+anonymous.com,36998,2.322
+yahoo.com,100934,2.276
+aol.com,28289,2.181

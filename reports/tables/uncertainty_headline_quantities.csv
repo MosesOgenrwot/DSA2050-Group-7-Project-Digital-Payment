@@ -1,0 +1,6 @@
+quantity,estimate,ci_low,ci_high
+Overall fraud rate (naive bootstrap),0.03499000914417313,0.034536144884343145,0.035447302468926745
+Overall fraud rate (day-clustered bootstrap),0.03499000914417313,0.03343799167127504,0.03661613939495283
+Risk ratio: identity record vs none,3.747653633251414,3.6487371686049417,3.8518588405754093
+"Median amount, fraud",75.0,72.95,77.0
+"Median amount, legitimate (200k rows)",72.95,71.95,74.489425
