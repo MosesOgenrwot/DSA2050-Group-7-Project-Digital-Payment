@@ -64,7 +64,3 @@ The competition rules do not allow the dataset to be redistributed, so the data 
 ## Team
 
 Moses Ogenrwot, student ID 673380, is the project lead. Susan Wanjiru, 673011, is the analyst. Sylvia Kaguuku, 672060, is the data engineer. Rachel Momita, 665601, leads modelling and evaluation. The individual notes are in `CONTRIBUTIONS.md`.
-
-## AI assistance
-
-The use of AI assistance is declared in `docs/ai_assistance_declaration.md`. Every figure in the notebooks and the report comes from running the code on the real data.
