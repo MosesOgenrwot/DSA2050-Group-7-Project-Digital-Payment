@@ -1,8 +1,8 @@
 # Preparation notes for the individual defence
 
-These notes follow how the analysis actually went. Each member should be able to answer the shared questions and the questions for their own part, in their own words. Run the notebooks yourself before the defence.
+These notes follow how the analysis actually went. 
 
-## The story in one minute
+## The story
 
 A review team can inspect about 2% of the day's payments. We ordered the day's payments with six models and compared them on 590,540 payments, testing on the last 34 days. The best model, gradient boosting with history features, finds fraud in 68.9% of the payments reviewed, against 3.6% for random review and 4.9% for largest amount first. We then showed that the choice of goal, the evaluation design and one family of masked fields change the conclusions.
 
